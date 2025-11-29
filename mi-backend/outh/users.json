@@ -1,0 +1,26 @@
+[
+    {
+        "user_id": "1",
+        "username": "Nacho",
+        "password": "123456"},
+        {
+        "user_id": "2",
+        "username": "Matias",
+        "password": "654321"
+        },
+        {
+        "user_id": "3",
+        "username": "Sofia",
+        "password": "abcdef"
+        },
+        {
+        "user_id": "4",
+        "username": "Lucia",
+        "password": "lucia"
+        },
+        {
+        "user_id": "5",
+        "username": "Giorsam",
+        "password": "paviliong7sam"
+        }
+]
